@@ -64,5 +64,3 @@ MIT
 ## Author
 
 Dee
-
-## Contact
