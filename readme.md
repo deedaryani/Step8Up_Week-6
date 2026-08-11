@@ -13,8 +13,8 @@ license, author, and contact details — and generates a md file.
 Clone the repository and set up a virtual environment:
 
 ```bash
-git clone git@github.com:deedaryani/Step8Up_Week-6.git
-cd Step8Up_Week-6
+git clone https://github.com/deedaryani/CMD-Line_Readme-Generator
+cd CMD-Line_Readme-Generator
 
 # Create and activate a virtual environment
 python -m venv venv / python3 -m venv venv
@@ -47,7 +47,7 @@ An `output.md` file is then written to the current directory.
 ## Project Structure
 
 ```
-Step8Up_Week-6
+CMD-Line_Readme-Generator
 ├── main.py                       # Entry point
 ├── requirements.txt              # Python dependencies
 ├── README.md                     # This file
